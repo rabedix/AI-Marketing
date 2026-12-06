@@ -33,10 +33,10 @@ _(ALMA™ · RADAR™ · ESCALA™ · IMÁN™ · FLUJO™ · CIMA™ · SISTEMA
 **Tier 2** (≈30 %): Solar directo, 15/18: mejor cierre (~55 %) y recompra alta, margen 25 % (estimado) [A VALIDAR]
 **Tier 3 / prueba** (≈10 %): Construcción, 14/18: margen 30–40 %, ciclo 20–120 días (estimado) [A VALIDAR]
 Solar vía aliado (13/18) se atiende cuando llega por el aliado, sin esfuerzo de marketing propio [A VALIDAR]
+**Proyectos especiales**: megaproyectos privados de más de COP 1.000 M. No se descartan (decisión del fundador), pero sus ciclos son de 200 a 350 días: se evalúan caso a caso y no consumen el esfuerzo de los tiers [A VALIDAR regla de entrada]
 
 **A quién NO** (por ahora):
 - Sector público (alcaldías, gobernación, empresas de servicios públicos) — confirmado por el fundador: ha sido el más problemático en contratación, entregables y pago; además concentra casi todo el valor perdido
-- Megaproyectos privados de más de COP 1.000 M — se caen después de 200 a 350 días [A VALIDAR]
 
 **Lo que dicen los clientes**: [PENDIENTE: entrevistas a 3–5 promotoras, fecha por acordar]
 **Percepción actual vs deseada**: [PENDIENTE: tras las entrevistas]
@@ -121,7 +121,6 @@ _Todos los skills agregan aquí; `/head-of-marketing` consolida. Lo no dicho es 
 | No haremos | Por qué | Qué libera | Lo revisamos en |
 |---|---|---|---|
 | Perseguir clientes del sector público | Los más problemáticos en contratación, entregables y pago; casi todo el valor perdido | Tiempo comercial y caja para promotoras | 2027-03 |
-| Perseguir megaproyectos de más de COP 1.000 M [A VALIDAR] | Ciclos de 200–350 días que no cierran | Tiempo comercial para promotoras | 2027-03 |
 
 ---
 <sub>Metodología AI Huevos · incorpora frameworks de MKT1 (Kramer & Booth), April Dunford, Russell Brunson y Maja Voje.</sub>
