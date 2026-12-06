@@ -49,7 +49,7 @@ Solar vía aliado (13/18) se atiende cuando llega por el aliado, sin esfuerzo de
 | Solar directo | 7–15 M | 10–20 días | ~55 % | 25 % | Alta | Sí | 15 |
 | Construcción | 2–11 M | 20–120 días | ~35 % | 30–40 % | Alta | Sí | 14 |
 | Solar vía aliado | 0,8–3,6 M | Inmediato | ~35 % | 25 % | Alta | Sí | 13 |
-| Comercial y turismo | 18–270 M | 150–300 días | Bajo | (no sé) | Baja | Sí | 9 + ? |
+| Comercial y turismo | 18–270 M | 150–300 días | Bajo | Medio-alto | Baja | Sí | 11 |
 | Inspección | (no sé) | (no sé) | (no sé) | (no sé) | 1 cliente | Sí | ? |
 
 Todos los grupos refieren: el boca a boca es el motor de crecimiento (insumo para §4).
