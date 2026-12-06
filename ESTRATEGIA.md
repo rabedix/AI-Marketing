@@ -23,15 +23,36 @@ _(ALMA™ · RADAR™ · ESCALA™ · IMÁN™ · FLUJO™ · CIMA™ · SISTEMA
 ---
 
 ## 2. Foco
-_Lo llena `/foco-icp`. Responde: ¿a quién le vendemos primero y a quién decimos que no?_
+**ICP tier 1** (≈60 % del esfuerzo): **Promotoras inmobiliarias (EX-VIZ)** — elegido por el fundador el 2026-12-06
+- Empresa: promotoras y constructoras de vivienda que venden proyectos sobre plano en Colombia [A VALIDAR tamaño y ciudades]
+- Quién decide y quién usa: [A VALIDAR: ¿gerente comercial, de mercadeo o de proyecto?]
+- Dolor que lo mueve: [PENDIENTE: en palabras del cliente, sale de las entrevistas]
+- Señal de que es momento de comprar: [A VALIDAR: ¿lanzamiento de un proyecto nuevo, apertura de sala de ventas?]
+- Por qué ganamos aquí: puntaje 16/18, el más alto de la tabla. Margen 50–60 %, ticket COP 4–40 M, ciclo ~15–20 días, cierre ~50 %, recompra alta (Grupo Valor 7 proyectos, Londoño Gómez 4) y refieren clientes (estimado)
 
-**ICP tier 1 (5 líneas):**
+**Tier 2** (≈30 %): Solar directo, 15/18: mejor cierre (~55 %) y recompra alta, margen 25 % (estimado) [A VALIDAR]
+**Tier 3 / prueba** (≈10 %): Construcción, 14/18: margen 30–40 %, ciclo 20–120 días (estimado) [A VALIDAR]
+Solar vía aliado (13/18) se atiende cuando llega por el aliado, sin esfuerzo de marketing propio [A VALIDAR]
 
-**Tiers 2 y 3:**
+**A quién NO** (por ahora) [A VALIDAR con el fundador]:
+- Megaproyectos y entidades públicas (alcaldías, gobernación, empresas de servicios públicos): concentran casi todo el valor perdido, negocios de más de COP 1.000 M que se caen después de 200 a 350 días
+- [PENDIENTE: segunda entrada, que elige el fundador]
 
-**A quién NO:**
+**Lo que dicen los clientes**: [PENDIENTE: entrevistas a 3–5 promotoras, fecha por acordar]
+**Percepción actual vs deseada**: [PENDIENTE: tras las entrevistas]
 
-**Lo que dicen nuestros clientes (citas textuales):**
+**Tabla de foco** (puntaje 1–3 por columna, todo estimado a partir de HubSpot):
+
+| Grupo | Ticket (COP) | Ciclo | Cierre | Margen | Recompra | Refiere | Total /18 |
+|---|---|---|---|---|---|---|---|
+| Promotoras (EX-VIZ) | 4–40 M | 15–20 días | ~50 % | 50–60 % | Alta | Sí | 16 |
+| Solar directo | 7–15 M | 10–20 días | ~55 % | 25 % | Alta | Sí | 15 |
+| Construcción | 2–11 M | 20–120 días | ~35 % | 30–40 % | Alta | Sí | 14 |
+| Solar vía aliado | 0,8–3,6 M | Inmediato | ~35 % | 25 % | Alta | Sí | 13 |
+| Comercial y turismo | 18–270 M | 150–300 días | Bajo | (no sé) | Baja | Sí | 9 + ? |
+| Inspección | (no sé) | (no sé) | (no sé) | (no sé) | 1 cliente | Sí | ? |
+
+Todos los grupos refieren: el boca a boca es el motor de crecimiento (insumo para §4).
 
 ---
 
@@ -99,6 +120,7 @@ _Todos los skills agregan aquí; `/head-of-marketing` consolida. Lo no dicho es 
 
 | No haremos | Por qué | Qué libera | Lo revisamos en |
 |---|---|---|---|
+| Perseguir megaproyectos y entidades públicas [A VALIDAR] | Casi todo el valor perdido; ciclos de 200–350 días que no cierran | Tiempo comercial para promotoras | 2027-03 |
 
 ---
 <sub>Metodología AI Huevos · incorpora frameworks de MKT1 (Kramer & Booth), April Dunford, Russell Brunson y Maja Voje.</sub>
