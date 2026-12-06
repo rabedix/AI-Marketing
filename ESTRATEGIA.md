@@ -25,7 +25,7 @@ _(ALMA™ · RADAR™ · ESCALA™ · IMÁN™ · FLUJO™ · CIMA™ · SISTEMA
 ## 2. Foco
 **ICP tier 1** (≈60 % del esfuerzo): **Promotoras inmobiliarias (EX-VIZ)** — elegido por el fundador el 2026-12-06
 - Empresa: promotoras y constructoras de vivienda que venden proyectos sobre plano en Colombia [A VALIDAR tamaño y ciudades]
-- Quién decide y quién usa: [A VALIDAR: ¿gerente comercial, de mercadeo o de proyecto?]
+- Quién decide: gerente de marketing, gerente comercial y/o gerente general (según el fundador). Quién usa: [A VALIDAR]
 - Dolor que lo mueve: [PENDIENTE: en palabras del cliente, sale de las entrevistas]
 - Señal de que es momento de comprar: [A VALIDAR: ¿lanzamiento de un proyecto nuevo, apertura de sala de ventas?]
 - Por qué ganamos aquí: puntaje 16/18, el más alto de la tabla. Margen 50–60 %, ticket COP 4–40 M, ciclo ~15–20 días, cierre ~50 %, recompra alta (Grupo Valor 7 proyectos, Londoño Gómez 4) y refieren clientes (estimado)
@@ -38,7 +38,8 @@ Solar vía aliado (13/18) se atiende cuando llega por el aliado, sin esfuerzo de
 **A quién NO** (por ahora):
 - Sector público (alcaldías, gobernación, empresas de servicios públicos) — confirmado por el fundador: ha sido el más problemático en contratación, entregables y pago; además concentra casi todo el valor perdido
 
-**Lo que dicen los clientes**: [PENDIENTE: entrevistas a 3–5 promotoras, fecha por acordar]
+**Cuentas objetivo tier 1** (nombradas por el fundador): Capital, Prodesa, Amarilo, Marval, Eme [A VALIDAR: Prodesa figura en HubSpot como prospecto, no cliente]
+**Lo que dicen los clientes**: [PENDIENTE: entrevistas a promotoras, fecha por acordar]
 **Percepción actual vs deseada**: [PENDIENTE: tras las entrevistas]
 
 **Tabla de foco** (puntaje 1–3 por columna, todo estimado a partir de HubSpot):
@@ -50,7 +51,7 @@ Solar vía aliado (13/18) se atiende cuando llega por el aliado, sin esfuerzo de
 | Construcción | 2–11 M | 20–120 días | ~35 % | 30–40 % | Alta | Sí | 14 |
 | Solar vía aliado | 0,8–3,6 M | Inmediato | ~35 % | 25 % | Alta | Sí | 13 |
 | Comercial y turismo | 18–270 M | 150–300 días | Bajo | Medio-alto | Baja | Sí | 11 |
-| Inspección | (no sé) | (no sé) | (no sé) | (no sé) | 1 cliente | Sí | ? |
+| Inspección | (no sé) | (no sé) | (no sé) | Medio | 1 cliente | Sí | ? |
 
 Todos los grupos refieren: el boca a boca es el motor de crecimiento (insumo para §4).
 
