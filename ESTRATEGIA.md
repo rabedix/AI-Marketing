@@ -34,9 +34,9 @@ _(ALMA™ · RADAR™ · ESCALA™ · IMÁN™ · FLUJO™ · CIMA™ · SISTEMA
 **Tier 3 / prueba** (≈10 %): Construcción, 14/18: margen 30–40 %, ciclo 20–120 días (estimado) [A VALIDAR]
 Solar vía aliado (13/18) se atiende cuando llega por el aliado, sin esfuerzo de marketing propio [A VALIDAR]
 
-**A quién NO** (por ahora) [A VALIDAR con el fundador]:
-- Megaproyectos y entidades públicas (alcaldías, gobernación, empresas de servicios públicos): concentran casi todo el valor perdido, negocios de más de COP 1.000 M que se caen después de 200 a 350 días
-- [PENDIENTE: segunda entrada, que elige el fundador]
+**A quién NO** (por ahora):
+- Sector público (alcaldías, gobernación, empresas de servicios públicos) — confirmado por el fundador: ha sido el más problemático en contratación, entregables y pago; además concentra casi todo el valor perdido
+- Megaproyectos privados de más de COP 1.000 M — se caen después de 200 a 350 días [A VALIDAR]
 
 **Lo que dicen los clientes**: [PENDIENTE: entrevistas a 3–5 promotoras, fecha por acordar]
 **Percepción actual vs deseada**: [PENDIENTE: tras las entrevistas]
@@ -120,7 +120,8 @@ _Todos los skills agregan aquí; `/head-of-marketing` consolida. Lo no dicho es 
 
 | No haremos | Por qué | Qué libera | Lo revisamos en |
 |---|---|---|---|
-| Perseguir megaproyectos y entidades públicas [A VALIDAR] | Casi todo el valor perdido; ciclos de 200–350 días que no cierran | Tiempo comercial para promotoras | 2027-03 |
+| Perseguir clientes del sector público | Los más problemáticos en contratación, entregables y pago; casi todo el valor perdido | Tiempo comercial y caja para promotoras | 2027-03 |
+| Perseguir megaproyectos de más de COP 1.000 M [A VALIDAR] | Ciclos de 200–350 días que no cierran | Tiempo comercial para promotoras | 2027-03 |
 
 ---
 <sub>Metodología AI Huevos · incorpora frameworks de MKT1 (Kramer & Booth), April Dunford, Russell Brunson y Maja Voje.</sub>
