@@ -39,7 +39,7 @@ Solar vía aliado (13/18) se atiende cuando llega por el aliado, sin esfuerzo de
 - Sector público (alcaldías, gobernación, empresas de servicios públicos) — confirmado por el fundador: ha sido el más problemático en contratación, entregables y pago; además concentra casi todo el valor perdido
 
 **Cuentas objetivo tier 1** (nombradas por el fundador): Capital, Prodesa, Amarilo, Marval, Eme [A VALIDAR: Prodesa figura en HubSpot como prospecto, no cliente]
-**Lo que dicen los clientes**: [PENDIENTE: entrevistas a promotoras, fecha por acordar]
+**Lo que dicen los clientes**: [PENDIENTE: entrevistas a promotoras (guía en foco-icp/guia-entrevistas-promotoras.md) — meta 2026-12-11; si no, 2027-01-11]
 **Percepción actual vs deseada**: [PENDIENTE: tras las entrevistas]
 
 **Tabla de foco** (puntaje 1–3 por columna, todo estimado a partir de HubSpot):
